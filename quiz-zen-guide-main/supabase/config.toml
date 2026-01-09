@@ -1,0 +1,11 @@
+project_id = "ehcqypzlppidowkeqdrf"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+
+[auth.email]
+enable_signup = true
+
+[functions.generate-quiz]
+verify_jwt = true
